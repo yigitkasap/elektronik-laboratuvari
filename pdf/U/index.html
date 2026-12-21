@@ -6,11 +6,12 @@
 <h3 id="bağlantı-sırası">Bağlantı sırası</h3>
 <ol>
 <li>Enerjiyi kesip 0 V hattını seç.</li>
-<li>DC artıyı anoda, katodu ampermetreye bağla.</li>
+<li>DC artıyı anoda, katodu ampermetreye bağla; DC eksiyi 0 V’a bağla.</li>
 <li>Ampermetre çıkışından 1 kΩ üzerinden 0 V’a dön.</li>
 <li>Voltmetreyi dirence paralel tak; Vi ve Vo kaydet.</li>
 <li>Vi’yi 0–1 V arası 0,1 V, 1–5 V arası 1 V artışla tara.</li>
-<li>DC kaynağı çıkar; jeneratörü aynı giriş ve 0 V’a tak.</li>
+<li>Enerjiyi kesip diyodu ters çevir; DC taramasını tekrarla ve sonra enerjiyi kesip diyodu ilk yönüne getir.</li>
+<li>DC kaynağı ve ampermetreyi çıkar; katodu doğrudan 1 kΩ’a bağla. Jeneratörü aynı giriş ve 0 V’a tak.</li>
 <li>CH1’i anoda, CH2’yi direnç üstüne, klipsleri 0 V’a tak.</li>
 <li>Normal ve X-Y ekranlarını karşılaştır; enerjiyi keserek zener ve LED ile tekrarla.</li>
 </ol>
@@ -37,7 +38,7 @@
 <td>Ters kutup</td>
 <td>≈ 0 V</td>
 <td>Sızıntı</td>
-<td>Vi</td>
+<td>−Vi</td>
 </tr>
 </tbody>
 </table>
@@ -66,7 +67,7 @@
 <li>Her C’yi sırayla yüke paralel tak (+ çıkış); değişimde boşalt. Yüksüz durumu da ölç.</li>
 <li>Köprü için A, B giriş; P, M çıkış düğümlerini ayır.</li>
 <li>Diyotları A→P, B→P, M→A, M→B yönünde kur (ok yönü anot→katot).</li>
-<li>100 kΩ’u P–M arasına, jeneratörü A–B arasına tak.</li>
+<li>100 kΩ’u P–M arasına, jeneratör kırmızısını A’ya, siyahını B’ye tak.</li>
 <li>CH1=P, CH2=M, her iki klips=B; INV CH2 + ADD ile farkı oku.</li>
 </ol>
 <h3 id="cihazlar">Cihazlar</h3>
@@ -95,7 +96,7 @@
 </tbody>
 </table>
 <h3 id="hesap">Hesap</h3>
-<p>Köprüde iki ileri düşüm: 5 − 2 × 0,7 = 3,6 V. Filtrede RC = 1000 × 22 µF = 22 ms; ΔV ≈ 4,3/(1000 × 0,022) = 0,195 V (küçük dalgalanma).</p>
+<p>Köprüde iki ileri düşüm: 5 − 2 × 0,7 = 3,6 V. Filtrede RC = 1000 Ω × 22 µF = 22 ms; ΔV ≈ 4,3/(1000 × 0,022) = 0,195 V (küçük dalgalanma).</p>
 <blockquote>
 <p><strong>Sık hata</strong></p>
 <ul>
@@ -120,7 +121,7 @@
 <li>Pozitif kenet için boşaltıp diyodu ters çevir, elektrolitik artısını çıkışa al.</li>
 <li>Katlayıcıda G giriş, O ortak, P üst ve M alt düğümlerini ayır.</li>
 <li>Diyotları G→P ve M→G; C1’i P(+)-O, C2’yi O(+)-M arasına tak.</li>
-<li>Jeneratör G–O, CH1 P, CH2 M; klipsler O; P−M ölç.</li>
+<li>Jeneratör kırmızı G, siyah O, CH1 P, CH2 M; klipsler O; P−M ölç.</li>
 </ol>
 <h3 id="cihazlar">Cihazlar</h3>
 <p>Kenet: yaklaşık 1 kHz, önerilen 5 V tepe, ofset sıfır, sinüs ve kare. Katlayıcı: 5 V tepe sinüs. DC kuplaj, CAL, başlangıçta 2 V/bölme ve 0,2 ms/bölme (1 kHz); tüm dalga ekrana sığacak biçimde ayarla.</p>
@@ -219,7 +220,7 @@
 </div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4> · Bölüm 5</div><h1 data-astro-cid-tnjq6fh4>Deney 5 · FET karakteristikleri</h1><p class="oz" data-astro-cid-tnjq6fh4>JFET akım taraması.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="fet-karakteristikleri">FET karakteristikleri</h2>
 <figure class="cizim"><img src="/elektronik-laboratuvari/cizim/d5/cizim_devre.png" alt="JFET akım taraması" loading="lazy"><figcaption>JFET akım taraması</figcaption></figure>
 <h3 id="malzeme-ve-uçlar">Malzeme ve uçlar</h3>
-<p>BF245, RD 100 Ω, RG 10 kΩ, iki DC çıkışı, ampermetre ve voltmetre. Föyde 1 G, 2 S, 3 D; üreticiye göre kontrol et.</p>
+<p>BF245, RD 100 Ω, RG 10 kΩ, iki DC çıkışı, ampermetre ve voltmetre. Pin sırası 1 G, 2 S, 3 D; üreticiye göre kontrol et.</p>
 <h3 id="bağlantı-sırası">Bağlantı sırası</h3>
 <ol>
 <li>İki DC çıkışı kes; S’yi 0 V’a bağla.</li>
@@ -274,7 +275,7 @@
 </div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4> · Bölüm 6</div><h1 data-astro-cid-tnjq6fh4>Deney 6 · FET yükselteci</h1><p class="oz" data-astro-cid-tnjq6fh4>Ortak source, kazanç 10.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="fet-yükselteci">FET yükselteci</h2>
 <figure class="cizim"><img src="/elektronik-laboratuvari/cizim/d6/cizim_devre.png" alt="Ortak source, kazanç 10" loading="lazy"><figcaption>Ortak source, kazanç 10</figcaption></figure>
 <h3 id="malzeme-ve-uçlar">Malzeme ve uçlar</h3>
-<p>BF245, önerilen RG 10 kΩ, RD 1,5 kΩ + 33 Ω; iki kaynak (DC, jeneratör). Föy pinleri 1 G, 2 S, 3 D; parçayı kontrol et.</p>
+<p>BF245, önerilen RG 10 kΩ, RD 1,5 kΩ + 33 Ω; iki kaynak (DC, jeneratör). Pin sırası 1 G, 2 S, 3 D; parçayı kontrol et.</p>
 <h3 id="bağlantı-sırası">Bağlantı sırası</h3>
 <ol>
 <li>Cihazları kapat, ortak 0 V’u belirle.</li>
@@ -287,7 +288,7 @@
 <li>Önce DC çalışma noktasını kontrol et, sonra genlik ve fazı ölç.</li>
 </ol>
 <h3 id="cihazlar">Cihazlar</h3>
-<p>Grup parametreleriyle 30 V tasarım örneği (katalog sınırı; parça güç/gerilim sınırını doğrula). Öneri 1 kHz, 0,2 Vpp, ofset 0; CH1 50 mV/bölme, CH2 1 V/bölme, 0,2 ms/bölme. DC ardından AC. Giriş yaklaşık 0,5 V’tan 2 V’a artırılır; genlik tanımı belirsiz.</p>
+<p>Grup parametreleriyle 30 V tasarım örneği (katalog sınırı; parça güç/gerilim sınırını doğrula). Öneri 1 kHz, 0,2 Vpp, ofset 0; CH1 50 mV/bölme, 0,2 ms/bölme. DC kontrolde CH2 2–5 V/bölme, AC genlik ölçümünde CH2 1 V/bölme (AC kuplaj). Giriş yaklaşık 0,5 V’tan 2 V’a artırılır; genlik tanımı belirsiz.</p>
 <h3 id="ölçüm-tablosu">Ölçüm tablosu</h3>
 <table>
 <thead>
@@ -303,7 +304,7 @@
 </tr>
 <tr>
 <td>Kazanç / faz</td>
-<td>10 / 180°</td>
+<td>Tasarım K = 10, ölçülen K ≈ 9 / 180°</td>
 </tr>
 <tr>
 <td>DC drain</td>
@@ -338,7 +339,7 @@
 <li>Offset’i ayarlayıp kolektör ortalamasını 5 V yap; sinüs, ardından kareyi izle.</li>
 </ol>
 <h3 id="cihazlar">Cihazlar</h3>
-<p>Önerilen 1 kHz, 0,2 Vpp, 0,96 V civarı ofset; CH1 50 mV/bölme, CH2 1 V/bölme, 0,2 ms/bölme. DC ile kutuplama, AC ile genlik oku.</p>
+<p>Önerilen 1 kHz, 0,2 Vpp, 0,95–0,96 V civarı ofset, 0,2 ms/bölme. DC kutuplama kontrolünde CH1 0,5 V/bölme, CH2 2 V/bölme; AC genlik ölçümünde CH1 50 mV/bölme, CH2 1 V/bölme (AC kuplaj).</p>
 <h3 id="ölçüm-tablosu">Ölçüm tablosu</h3>
 <table>
 <thead>
@@ -363,7 +364,7 @@
 </tbody>
 </table>
 <h3 id="hesap">Hesap</h3>
-<p>RB = β × RC/K = 430 × 1000/20 = 21,5 kΩ. IB = 5/430 = 0,01163 mA; offset ≈ 0,7 + 0,00001163 × 21500 = 0,95 V. K = 4/0,2 = 20.</p>
+<p>RB = β × RC/K = 430 × 1000/20 = 21,5 kΩ. IB = 5/430 = 0,01163 mA; VBE ≈ 0,7 V için offset ≈ 0,7 + 0,00001163 × 21500 = 0,95 V (uygulamada ≈ 0,96 V). K = 4/0,2 = 20.</p>
 <blockquote>
 <p><strong>Sık hata</strong></p>
 <ul>
@@ -418,7 +419,7 @@
 </tbody>
 </table>
 <h3 id="hesap">Hesap</h3>
-<p>ID = (15 − 7,5)/1000 = 7,5 mA. Örnek K = 2/0,20 = 10; T = 5 × 2 ms = 10 ms, faz = 360° × 5/10 = 180°.</p>
+<p>ID = (15 − 7,5) V / 1000 Ω = 7,5 mA. Örnek K = 2/0,20 = 10; T = 5 × 2 ms = 10 ms, faz = 360° × 5 ms / 10 ms = 180°.</p>
 <blockquote>
 <p><strong>Sık hata</strong></p>
 <ul>
@@ -439,7 +440,7 @@
 <li>Şekil 24: E’yi 0 V’a, C’yi R2 üzerinden +12 V’a bağla.</li>
 <li>LED anodunu C’ye, katodunu 0 V’a tak.</li>
 <li>TTL girişinden R1 üzerinden B’ye git; jeneratör siyahı 0 V.</li>
-<li>12 V DC’yi bağla, LED’in iki durumunu izle.</li>
+<li>12 V DC artıyı +12 V’a, eksiyi 0 V’a bağla; LED’in iki durumunu izle.</li>
 <li>Gücü kes; Şekil 25 için E-toprak telini ve eski yükü sök.</li>
 <li>C’yi +12 V’a, E’yi R2 üzerinden LED anoduna, katodu 0 V’a bağla.</li>
 <li>İsteğe bağlı CH1 TTL, CH2 Şekil 24’te C, 25’te E; klipsler ortak 0 V.</li>

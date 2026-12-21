@@ -2,9 +2,9 @@
 
 Aşağıdakiler kendi lisanslarındadır; CC BY-SA 4.0 bunları kapsamaz.
 
-- **three.js** (MIT) · https://github.com/mrdoob/three.js · 3B deney sahneleri.
 - **Astro** (MIT) · https://astro.build · site derleyicisi.
+- **matplotlib** (PSF tabanlı lisans) · https://matplotlib.org · çizimler bununla üretildi; kütüphanenin kendisi bu depoda yer almaz.
 - **Yazı tipleri** (SIL Open Font License 1.1) · Google Fonts üzerinden yüklenir.
-- **Deney föyü ve ders videoları** Akdeniz Üniversitesi Fizik Bölümüne aittir; bu depoda yer almazlar. Derslerde yalnızca okunan ölçüm değerleri ve deney adımları özetlenir.
-- **Ders kitabı** (Jenkins ve White, *Fundamentals of Optics*) kaynak olarak gösterilir; metni kopyalanmamıştır.
-- Cihazlarda görünen marka ve model adları sahiplerine aittir.
+- **Devre Simülatörü** · https://yigitkasap.github.io/devre-simulatoru/ · deney sayfalarına iframe ile gömülür, bu depoda yer almaz. Kodu AGPL-3.0, içeriği CC BY-SA 4.0 lisanslıdır; kaynak: https://github.com/yigitkasap/devre-simulatoru
+- **Deney föyü** Akdeniz Üniversitesi Fizik Bölümüne aittir; bu depoda yer almaz. Föyün sayfa görüntüleri ve metni sitede kullanılmaz; dersler kendi anlatımı ve çizimleriyle yazılmıştır.
+- Elemanlarda ve cihazlarda görünen marka ve model adları (1N4001, BF245, BC107, IRF510, GW Instek vb.) sahiplerine aittir.

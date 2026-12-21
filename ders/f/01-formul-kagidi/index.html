@@ -4,21 +4,21 @@
 <li>VD = Vi − Vo; VD diyot, Vi giriş, Vo direnç gerilimi (V). I = Vo/R; 1 kΩ ile 1 V başına 1 mA.</li>
 <li>I = IS × (exp(VD/(n × VT)) − 1); IS ters doyma akımı (A), n idealite katsayısı (birimsiz), VT ısıl gerilim (V).</li>
 <li>Silisyum için VD ≈ 0,7 V. Vi = 5 V → Vo = 4,3 V → I = 4,3 mA.</li>
-<li>Vpp = 2 × VTep; tepeden tepeye ve tepe gerilimleri (V). T = 1/f; T periyot (s), f frekans (Hz). 1 MHz → 1 µs.</li>
+<li>Vpp = 2 × Vtepe; tepeden tepeye ve tepe gerilimleri (V). T = 1/f; T periyot (s), f frekans (Hz). 1 MHz → 1 µs.</li>
 </ul></article><article class="sayfa metin"><div class="ust"><span>Formül kağıdı · Formül kağıdı</span><span>s. 2</span></div><h2 id="deney-2--doğrultucular"><span class="fk-d2">Deney 2 · Doğrultucular</span></h2>
 <ul>
-<li>Yarım dalga: Vo ≈ max(0, Vi − 0,7 V); Vi giriş, Vo çıkış (V). İdeal ortalama VDC = VT/π; VT giriş tepesi (V). 5 V → 4,3 V gerçek tepe, 1,59 V ideal ortalama.</li>
+<li>Yarım dalga: Vo ≈ max(0, Vi − 0,7 V); Vi giriş, Vo çıkış (V). İdeal ortalama VDC = Vtepe/π; Vtepe giriş tepesi (V). 5 V → 4,3 V gerçek tepe, 1,59 V ideal ortalama.</li>
 <li>Q = C × V; Q yük (C), C kapasite (F), V gerilim (V). τ = R × C; τ zaman sabiti (s), R yük (Ω).</li>
-<li>V(t) = Vtepe × exp(−t/RC); t boşalma süresi (s). ΔV ≈ Vtepe/(f × R × C); ΔV küçük dalgalanma (V), f dolum frekansı (Hz). 22 µF, 1 kΩ → 22 ms; 5 V giriş, 1 kHz → ΔV ≈ 0,195 V.</li>
-<li>Köprü: Vo ≈ max(0, |Vi| − 1,4 V); ideal VDC = 2 × VT/π, fç = 2 × fg (giriş ve çıkış frekansı, Hz). VT = 5 V → 3,6 V gerçek tepe, 3,18 V ideal ortalama.</li>
-<li>Yüksüz halde RL → ∞ (Ω); sızıntı yoksa kondansatör gerilimini korur.</li>
+<li>V(t) = Vtepe × exp(−t/RC); t boşalma süresi (s). ΔV ≈ Vtepe/(f × R × C); burada Vtepe doğrultulmuş tepe gerilimi (V), yarım dalgada Vtepe ≈ giriş tepe gerilimi − 0,7 V. ΔV küçük dalgalanma (V), f dolum frekansı (Hz). 22 µF, 1 kΩ → 22 ms; 5 V giriş tepesi, 1 kHz → Vtepe ≈ 4,3 V, ΔV ≈ 0,195 V.</li>
+<li>Köprü: Vo ≈ max(0, |Vi| − 1,4 V); ideal VDC = 2 × Vtepe/π, fç = 2 × fg (fç çıkış, fg giriş frekansı, Hz). Vtepe = 5 V (giriş) → 3,6 V gerçek tepe, 3,18 V ideal ortalama.</li>
+<li>Yüksüz halde R → ∞ (Ω); sızıntı yoksa kondansatör gerilimini korur.</li>
 </ul></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Formül kağıdı · Formül kağıdı</span><span>s. 3</span></div><h2 id="deney-3--kenetleyici-ve-katlayıcı"><span class="fk-d3">Deney 3 · Kenetleyici ve katlayıcı</span></h2>
 <ul>
 <li>Q = C × V; Q yük (C), C kapasite (F), V gerilim (V). τ = RC (s); R = 10 kΩ, C = 2,2 µF → 22 ms. T/2 = 1/(2f); 1 kHz → 0,5 ms.</li>
-<li>Negatif kenet: Vç ≈ Vg − (VT − VD). Pozitif kenet: Vç ≈ Vg + (VT − VD). Vç çıkış, Vg anlık giriş, VT giriş tepesi, VD ileri diyot düşümü (V).</li>
-<li>VT = 5 V, VD ≈ 0,7 V → kayma 4,3 V, negatif kenette −9,3…+0,7 V, pozitif kenette −0,7…+9,3 V; Vpp ≈ 10 V.</li>
+<li>Negatif kenet: Vç ≈ Vg − (Vtepe − VD). Pozitif kenet: Vç ≈ Vg + (Vtepe − VD). Vç çıkış, Vg anlık giriş, Vtepe giriş tepesi, VD ileri diyot düşümü (V).</li>
+<li>Vtepe = 5 V, VD ≈ 0,7 V → kayma 4,3 V, negatif kenette −9,3…+0,7 V, pozitif kenette −0,7…+9,3 V; Vpp ≈ 10 V.</li>
 <li>İdeal negatif kenet alt tepesi −V1 − V2; V1 ve V2 girişin pozitif ve negatif tepe büyüklükleri (V).</li>
-<li>Katlayıcı: VP ≈ VT − VD, VM ≈ −(VT − VD), Vç = VP − VM ≈ 2 × (VT − VD). VP ve VM kondansatör düğüm gerilimleri (V). 5 V → 8,6 V (yüksüz gerçek yaklaşım).</li>
+<li>Katlayıcı: VP ≈ Vtepe − VD, VM ≈ −(Vtepe − VD), Vç = VP − VM ≈ 2 × (Vtepe − VD). VP ve VM kondansatör düğüm gerilimleri (V). 5 V → 8,6 V (yüksüz gerçek yaklaşım).</li>
 </ul></article><article class="sayfa metin"><div class="ust"><span>Formül kağıdı · Formül kağıdı</span><span>s. 4</span></div><h2 id="deney-4--kırpıcı"><span class="fk-d4">Deney 4 · Kırpıcı</span></h2>
 <ul>
 <li>Referanslı seri: Vo ≈ max(0, Vi − VG − VD); ideal durumda VD = 0. Vi giriş, Vo çıkış, VG DC referans, VD diyot düşümü (V). VG = 2 V, Vi = 5 V → 2,3 V.</li>
@@ -44,19 +44,19 @@
 <ul>
 <li>β = IC/IB; β akım kazancı (birimsiz), IC kolektör, IB baz, IE emetör akımı (A). IE = IB + IC.</li>
 <li>IB ≈ (vs − VBE)/RB, IC ≈ β × IB, VCE = VCC − IC × RC; vs giriş, VBE baz-emetör, VCE kolektör-emetör, VCC besleme (V), RB ve RC direnç (Ω).</li>
-<li>vç = A − K × vs; A = VCC + K × VBE (V), K = β × RC/RB. RB = β × RC/K; 430 × 1 kΩ/20 = 21,5 kΩ.</li>
-<li>Offset ≈ VBE + IB × RB; VBE ≈ 0,7 V, IC = 5 mA → yaklaşık 0,95 V. Doyumda VCE ≈ 0,2 V.</li>
-<li>rπ ≈ β × 0,026 V/IC; rπ küçük sinyal baz-emetör direnci (Ω). Örnek 2236 Ω; düzeltilmiş RB ≈ 19,3 kΩ.</li>
+<li>vç = A − K × vs; vç çıkış (VCE) gerilimi (V), A = VCC + K × VBE (V), K = β × RC/RB. RB = β × RC/K; 430 × 1 kΩ/20 = 21,5 kΩ.</li>
+<li>Offset ≈ VBE + IB × RB; VBE ≈ 0,7 V, IC = 5 mA → yaklaşık 0,95 V (uygulamada ≈ 0,96 V). Doyumda VCE ≈ 0,2 V.</li>
+<li>rπ ≈ β × 0,026 V/IC; rπ küçük sinyal baz-emetör direnci (Ω). Örnek 2236 Ω; RB,düz = β × RC/K − rπ ≈ 19,3 kΩ.</li>
 <li>K = Vout,pp/Vin,pp, φ = 360° × Δt/T; 4 V/0,2 V = 20, 0,5/1 ms → 180°.</li>
 </ul></article><article class="sayfa metin"><div class="ust"><span>Formül kağıdı · Formül kağıdı</span><span>s. 8</span></div><h2 id="deney-8--mosfet-yükselteci"><span class="fk-d8">Deney 8 · MOSFET yükselteci</span></h2>
 <ul>
-<li>ID = K × (VGS − VT)² (doyum, VGS &gt; VT); ID akım (A), K model katsayısı (A/V²), VGS gate-source, VT eşik (V; IRF510 için 2–4 V).</li>
+<li>ID = K × (VGS − VT)² (doyum, VGS &gt; VT); ID akım (A), K model katsayısı (A/V²), VGS gate-source gerilimi, VT eşik gerilimi (V; IRF510 için 2–4 V).</li>
 <li>Doyum: VDS ≥ VGS − VT; omik: 0 ≤ VDS &lt; VGS − VT; kesim: VGS ≤ VT. VDS drain-source gerilimi (V).</li>
 <li>K = μ × ε × ω/(2 × T × L); μ hareketlilik (m²/(V·s)), ε oksit geçirgenliği (F/m), ω kanal genişliği, T oksit kalınlığı, L kanal uzunluğu (m).</li>
 <li>VDS = VDD − ID × RD; VDD besleme (V), RD Ω. gm = dID/dVGS = 2 × K × (VGS − VT) (S, A/V).</li>
 <li>ΔID ≈ gm × ΔVGS, ΔVDS = −RD × ΔID; Δ gerilim (V) ve akım (A) değişimleri.</li>
 <li>Av = −gm × RD; Kv = |Av| = 2 × K × (VGS − VT) × RD = 2 × √(K × ID) × RD (birimsiz).</li>
-<li>vDS ≈ A − Kv × vS; A DC çıkış, vS küçük giriş (V). Föyde Kv = −2 × K × RD × VT, negatif eşikli tip için sıfır gate civarında geçerli. IRF510 için pozitif DC kutuplama gerekir.</li>
+<li>vDS ≈ A − Kv × vS; A DC çıkış, vS küçük giriş (V). Kv = −2 × K × RD × VT, negatif eşikli tip için sıfır gate civarında geçerli. IRF510 için pozitif DC kutuplama gerekir.</li>
 <li>VDD = 15 V, RD = 1 kΩ; VDS = 7,5 V → ID = 7,5 mA; üst akım sınırı 15 mA.</li>
 <li>Kv = Vout,pp/Vin,pp; φ = 360° × Δt/T; örnek 2/0,20 = 10, 5/10 ms → 180°.</li>
 </ul></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Formül kağıdı · Formül kağıdı</span><span>s. 9</span></div><h2 id="deney-9--transistör-anahtar"><span class="fk-d9">Deney 9 · Transistör anahtar</span></h2>
@@ -65,9 +65,9 @@
 <li>Şekil 24: IB ≈ (VS − VBE)/R1; IC,doyum ≈ (VCC − VCE,doyum)/R2. Doyum koşulu β × IB ≥ IC,doyum. VS giriş, VCC besleme, VBE baz-emetör, VCE,doyum doyum gerilimi (V); R1, R2 (Ω).</li>
 <li>Düşük giriş: ILED ≈ (VCC − VLED)/R2; ILED LED akımı (A), VLED ileri LED gerilimi (V). 12 V, 1 kΩ ve 2 V LED → 10 mA.</li>
 <li>Şekil 25: IE = (β + 1) × IB; VS = IB × R1 + VBE + VLED + IE × R2; IB = (VS − VBE − VLED)/(R1 + (β + 1) × R2).</li>
-<li>VE = VLED + IE × R2, VCE = VCC − VE; VE emetör gerilimi (V). Örnek VS = 5 V, β = 100, VBE = 0,7 V, R1 = 10 kΩ → IB ≈ 20,72 µA, IE ≈ 2,09 mA; VE ≈ 4,09 V.</li>
-<li>Varsayımsal doyumda IE ≈ (VCC − VCE,doyum − VLED)/R2; 9,9 mA, fakat bu örnekte 5 V giriş yeterli değildir.</li>
-<li>P = I² × R; P güç (W), I akım (A), R Ω. T = 1/f; 1 Hz → 1 s. DUTY = thyüksek/T × 100%; %50 → 0,5 s.</li>
+<li>VE = VLED + IE × R2, VCE = VCC − VE; VE emetör gerilimi (V). Örnek VS = 5 V, β = 100, VBE = 0,7 V, R1 = 10 kΩ, R2 = 1 kΩ, VLED = 2 V → IB ≈ 20,72 µA, IE ≈ 2,09 mA; VE ≈ 4,09 V.</li>
+<li>Varsayımsal doyumda IE ≈ (VCC − VCE,doyum − VLED)/R2; VCE,doyum ≈ 0,1 V varsayımıyla 9,9 mA, fakat bu örnekte 5 V giriş yeterli değildir.</li>
+<li>P = I² × R; P güç (W), I akım (A), R Ω. T = 1/f; 1 Hz → 1 s. DUTY = tyüksek/T × %100; tyüksek yüksek seviye süresi (s), %50 → 0,5 s.</li>
 </ul></article><article class="sayfa metin"><div class="ust"><span>Formül kağıdı · Formül kağıdı</span><span>s. 10</span></div><h2 id="ek-a--direnç-renk-kodu-ve-ortak-ölçümler">Ek A · Direnç renk kodu ve ortak ölçümler</h2>
 <p>Dört bantta ilk iki renk sayı, üçüncü çarpan, dördüncü toleranstır. R = (10 × a + b) × çarpan (Ω); a ve b ilk iki rakam.</p>
 <table>
@@ -162,7 +162,7 @@
 </table>
 <ul>
 <li>Kahverengi-siyah-kırmızı → 10 × 100 = 1 kΩ; turuncu çarpanla 10 kΩ.</li>
-<li>Vpp = bölme × VOLTS/DIV × prob katsayısı (V); VTep = Vpp/2.</li>
+<li>Vpp = bölme × VOLTS/DIV × prob katsayısı (V); Vtepe = Vpp/2.</li>
 <li>T = yatay bölme × TIME/DIV (s); f = 1/T (Hz).</li>
 <li>Yüzde fark = |ölçülen − beklenen|/|beklenen| × %100 (aynı birimdeki değerler).</li>
 </ul></article></div><div class="ders-alt"><span></span><span class="not">Elektronik Laboratuvarı çalışma notları.</span><a class="dug acik k" href="/elektronik-laboratuvari/deney/F/">Formül kağıdı bölümleri</a></div></main><script>
