@@ -98,6 +98,36 @@
 </ul>
 </li>
 </ul>
+<table>
+<thead>
+<tr>
+<th>Büyüklük</th>
+<th>Formül</th>
+<th>Beklenen değer</th>
+<th>Ölçtüğün</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Akım (X-Y düşey ölçeği)</td>
+<td>I = Vo / R</td>
+<td>R = 1 kΩ iken düşeyde 1 V = 1 mA</td>
+<td></td>
+</tr>
+<tr>
+<td>Diyot gerilimi (yatay düzeltme)</td>
+<td>VD = Vi − Vo</td>
+<td>5 − 4,3 = 0,7 V</td>
+<td></td>
+</tr>
+<tr>
+<td>CH2 çıkışı (5 V tepe, 1 kHz)</td>
+<td>Doğrudan okuma</td>
+<td>~4,2 V (videoda)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 </div></section><section class="ders" data-astro-cid-tnjq6fh4><div class="ust" data-astro-cid-tnjq6fh4> · Bölüm 2</div><h1 data-astro-cid-tnjq6fh4>Deney 2 · Doğrultucular</h1><p class="oz" data-astro-cid-tnjq6fh4>Yarım dalga, filtre ve köprü.</p><div class="metin" data-astro-cid-tnjq6fh4><h2 id="yarım-dalga-ve-filtre">Yarım dalga ve filtre</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d2/cizim_half.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d2/cizim_half.png" alt="Yarım dalga doğrultucu" loading="lazy" style="width:358px"></a><figcaption>Yarım dalga doğrultucu</figcaption></figure>
 <h3 id="malzeme-ve-uçlar">Malzeme ve uçlar</h3>
@@ -224,6 +254,48 @@
 </ul>
 </li>
 </ul>
+<table>
+<thead>
+<tr>
+<th>Büyüklük</th>
+<th>Formül</th>
+<th>Beklenen değer</th>
+<th>Ölçtüğün</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zaman sabiti</td>
+<td>τ = R × C</td>
+<td>10 kΩ × 2,2 µF = 22 ms</td>
+<td></td>
+</tr>
+<tr>
+<td>Yarım periyot (1 kHz)</td>
+<td>T / 2 = 1 / (2 × f)</td>
+<td>0,5 ms (τ ≫ T/2)</td>
+<td></td>
+</tr>
+<tr>
+<td>DC kayma</td>
+<td>Vtepe − VD</td>
+<td>5 − 0,7 = 4,3 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Üst tepe</td>
+<td>VD</td>
+<td>+0,7 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Çıkış aralığı</td>
+<td>Vo = Vi − (Vtepe − VD)</td>
+<td>−9,3…+0,7 V</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2 id="pozitif-kenetleyici">Pozitif kenetleyici</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d3/cizim_clampp.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d3/cizim_clampp.png" alt="Diyot anodu 0 V'ta iken çıkış dalgası yukarı kayar" loading="lazy" style="width:398px"></a><figcaption>Diyot anodu 0 V'ta iken çıkış dalgası yukarı kayar</figcaption></figure>
 <p><strong>Malzeme:</strong> 1N4001 (çizgi katot), 10 kΩ, 2,2 µF.</p>
@@ -368,6 +440,42 @@
 </ul>
 </li>
 </ul>
+<table>
+<thead>
+<tr>
+<th>Büyüklük</th>
+<th>Formül</th>
+<th>Beklenen değer</th>
+<th>Ölçtüğün</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pozitif yarı dalga</td>
+<td>Vo = 0 (diyot kesimde)</td>
+<td>0 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Negatif tepe (5 V tepe giriş)</td>
+<td>Vo = Vi + VD</td>
+<td>−5 + 0,7 = −4,3 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Negatif tepe (6 V tepe giriş)</td>
+<td>Vo = Vi + VD</td>
+<td>−6 + 0,7 = −5,3 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Çıkış aralığı (5 V tepe)</td>
+<td>min(0, Vi + VD)</td>
+<td>−4,3…0 V</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2 id="tek-taraflı-paralel-kırpıcı-13b">Tek taraflı paralel kırpıcı (13b)</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d4/cizim_tek_taraf.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d4/cizim_tek_taraf.png" alt="Çıkıştaki diyot ve +4 V referans üst tepeyi 4,7 V'ta sınırlar" loading="lazy" style="width:363px"></a><figcaption>Çıkıştaki diyot ve +4 V referans üst tepeyi 4,7 V'ta sınırlar</figcaption></figure>
 <p><strong>Malzeme:</strong> 1N4001 (bant katot), 10 kΩ, +4 V DC referans.</p>
@@ -398,6 +506,36 @@
 </ul>
 </li>
 </ul>
+<table>
+<thead>
+<tr>
+<th>Büyüklük</th>
+<th>Formül</th>
+<th>Beklenen değer</th>
+<th>Ölçtüğün</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Üst sınır</td>
+<td>VG + VD</td>
+<td>4 + 0,7 = 4,7 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Alt tepe (5 V tepe giriş)</td>
+<td>Vo = Vi</td>
+<td>−5 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Çıkış aralığı</td>
+<td>min(Vi, VG + VD)</td>
+<td>−5…4,7 V</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2 id="çift-taraflı-paralel-kırpıcı-13c">Çift taraflı paralel kırpıcı (13c)</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d4/cizim_parallel.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d4/cizim_parallel.png" alt="Zıt iki diyot kolu çıkışı üstte +3,7 V, altta −2,7 V ile sınırlar" loading="lazy" style="width:456px"></a><figcaption>Zıt iki diyot kolu çıkışı üstte +3,7 V, altta −2,7 V ile sınırlar</figcaption></figure>
 <p><strong>Malzeme:</strong> İki 1N4001 (bant katot), 10 kΩ, +3 V ve −2 V DC referanslar.</p>
@@ -429,6 +567,36 @@
 </ul>
 </li>
 </ul>
+<table>
+<thead>
+<tr>
+<th>Büyüklük</th>
+<th>Formül</th>
+<th>Beklenen değer</th>
+<th>Ölçtüğün</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Üst sınır</td>
+<td>Vüst = +3 V + VD</td>
+<td>3 + 0,7 = 3,7 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Alt sınır</td>
+<td>Valt = −2 V − VD</td>
+<td>−2 − 0,7 = −2,7 V</td>
+<td></td>
+</tr>
+<tr>
+<td>Çıkış aralığı</td>
+<td>min(Vüst, max(Valt, Vi))</td>
+<td>−2,7…3,7 V</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2 id="i̇ki-alt-sınırlı-kırpıcı-13d">İki alt sınırlı kırpıcı (13d)</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d4/cizim_lower.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d4/cizim_lower.png" alt="Aynı yönlü iki alt sınır kolunda yüksek eşik olan +2,3 V baskındır" loading="lazy" style="width:456px"></a><figcaption>Aynı yönlü iki alt sınır kolunda yüksek eşik olan +2,3 V baskındır</figcaption></figure>
 <p><strong>Malzeme:</strong> İki 1N4001 (bant katot), 10 kΩ, +3 V ve −2 V DC referanslar.</p>
