@@ -38,51 +38,55 @@
 <li>Kaynaklar kapalıyken +12 V ve 0 V raylarını ayır.</li>
 <li>Şekil 24: E’yi 0 V’a, C’yi R2 üzerinden +12 V’a bağla.</li>
 <li>LED anodunu C’ye, katodunu 0 V’a tak.</li>
-<li>TTL girişinden R1 üzerinden B’ye git; jeneratör siyahı 0 V.</li>
-<li>12 V DC artıyı +12 V’a, eksiyi 0 V’a bağla; LED’in iki durumunu izle.</li>
+<li>OUTPUT PULSE girişinden R1 üzerinden B’ye git; jeneratör siyahı 0 V <em>(kaynak: lab cihaz fotoğrafı)</em>.</li>
+<li>12 V DC kaynağı ayarla (ekran kayabileceğinden voltmetreyle doğrula), artıyı +12 V’a, eksiyi 0 V’a bağla; LED’in iki durumunu izle <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ol></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 9 · Transistör anahtar</span><span>s. 2</span></div><h2 id="transistör-anahtar-şekil-25">Transistör anahtar: Şekil 25</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d9/cizim_seri.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d9/cizim_seri.png" alt="Şekil 25 · LED emetör kolunda" loading="lazy" style="width:500px"></a><figcaption>Şekil 25 · LED emetör kolunda</figcaption></figure>
 <h3 id="bağlantı-sırası-devam">Bağlantı sırası (devam)</h3>
 <ol start="6">
 <li>Gücü kes; Şekil 25 için E-toprak telini ve eski yükü sök.</li>
 <li>C’yi +12 V’a, E’yi R2 üzerinden LED anoduna, katodu 0 V’a bağla.</li>
-<li>İsteğe bağlı CH1 TTL, CH2 Şekil 24’te C, 25’te E; klipsler ortak 0 V.</li>
+<li>İsteğe bağlı CH1 jeneratör sinyali, CH2 Şekil 24’te C, 25’te E; klipsler ortak 0 V <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ol>
 <h3 id="cihazlar">Cihazlar</h3>
-<p>OUTPUT PULSE/TTL, öneri 1 Hz, %50 görev oranı. Örnek 0/5 V; osiloskop gerekmez, isteğe bağlı DC/CAL, 2 V/bölme, 0,2 s/bölme.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 9 · Transistör anahtar</span><span>s. 3</span></div><h2 id="transistör-anahtar-ölçüm-ve-hesap">Transistör anahtar: ölçüm ve hesap</h2>
+<ul>
+<li><strong>GW GFG-8015G</strong> <em>(kaynak: lab cihaz fotoğrafı)</em>: <strong>OUTPUT PULSE</strong> çıkışı (panelde “TTL” yazısı yoktur), <strong>1 Hz</strong> (kadran 1,0 × RANGE 1), %50 DUTY; yaklaşık <strong>3–3,5 V</strong> kare dalga verir <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li><strong>İsteğe bağlı osiloskop:</strong> prob X1, DC kuplaj, VARIABLE/SWP. VAR. = CAL, GND ile sıfır çizgisi, 2 V/bölme, 0,2 s/bölme; iki kanal birlikte Protek 6502A’da CHOP, Matrix MOS-620CH’de MODE DUAL ve CHOP <em>(kaynak: lab cihaz fotoğrafı)</em>.</li>
+</ul></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 9 · Transistör anahtar</span><span>s. 3</span></div><h2 id="transistör-anahtar-ölçüm-ve-hesap">Transistör anahtar: ölçüm ve hesap</h2>
 <h3 id="ölçüm-tablosu">Ölçüm tablosu</h3>
 <table>
 <thead>
 <tr>
-<th>Giriş</th>
+<th>Giriş (OUTPUT PULSE)</th>
 <th>Şekil 24</th>
 <th>Şekil 25</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Düşük</td>
+<td>Düşük (0 V)</td>
 <td>Yanık, 10 mA</td>
 <td>Sönük</td>
 </tr>
 <tr>
-<td>Yüksek</td>
+<td>Yüksek (+3,5 V)</td>
 <td>Sönük (doyarsa)</td>
-<td>Yanık, ≈2,09 mA</td>
+<td>Yanık, ≈0,73 mA</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Normal OUTPUT 50Ω (1 Hz kare dalga) eşikleri</strong> <em>(kaynak: 2020-21 lab videosu)</em>: Şekil 24’te 1 V’ta sürekli yanar, ≈<strong>1,1 V</strong>’tan itibaren yanıp söner; Şekil 25’te 1 V’ta hiç yanmaz, ≈<strong>2,5 V</strong>’tan itibaren yanıp söner.</p>
 <h3 id="hesap">Hesap</h3>
-<p>Örnek (temsili): β = 100, VLED = 2 V, VBE = 0,7 V, VCE,doyum = 0,1 V.</p>
+<p>Örnek (VS = 3,5 V <em>(kaynak: 2020-21 lab videosu)</em>; temsili β = 100, VLED = 2 V, VBE = 0,7 V, VCE,doyum = 0,1 V):</p>
 <ul>
 <li><strong>Şekil 24 düşük:</strong> ILED = (12 V − 2 V) / 1000 Ω = 10 mA.</li>
-<li><strong>Şekil 24 yüksek:</strong> IB = (5 V − 0,7 V) / 10000 Ω = 0,43 mA; β × IB = 43 mA &gt; IC,doyum = (12 V − 0,1 V) / 1000 Ω = 11,9 mA (doyum).</li>
+<li><strong>Şekil 24 yüksek:</strong> IB = (3,5 V − 0,7 V) / 10000 Ω = 0,28 mA; β × IB = 28 mA &gt; IC,doyum = (12 V − 0,1 V) / 1000 Ω = 11,9 mA (doyum, LED söner).</li>
 </ul></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 9 · Transistör anahtar</span><span>s. 4</span></div><h2 id="transistör-anahtar-şekil-25-hesabı">Transistör anahtar: Şekil 25 hesabı</h2>
-<p><strong>Şekil 25 yüksek giriş:</strong></p>
+<p><strong>Şekil 25 yüksek giriş (3,5 V):</strong></p>
 <ul>
 <li>β = 100 olduğundan IE = (β + 1) × IB = 101 × IB.</li>
-<li>IB = (5 V − 0,7 V − 2 V) / (10 kΩ + 101 × 1 kΩ) = 20,72 µA.</li>
-<li>IE = 101 × 20,72 µA ≈ 2,09 mA.</li>
+<li>IB = (3,5 V − 0,7 V − 2 V) / (10 kΩ + 101 × 1 kΩ) = 0,8 V / 111 kΩ ≈ 7,21 µA.</li>
+<li>IE = 101 × 7,21 µA ≈ 0,73 mA (VE ≈ 2,73 V, VCE ≈ 9,27 V; LED yanar ama sönük olabilir).</li>
 </ul>
 <p>Bu hesap aktif bölge varsayımına dayanır.</p>
 <blockquote>

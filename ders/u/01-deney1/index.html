@@ -8,18 +8,19 @@
 <li>Ampermetre çıkışından 1 kΩ üzerinden 0 V’a dön.</li>
 <li>DC eksiyi 0 V hattına bağla.</li>
 <li>Voltmetreyi 1 kΩ dirence paralel tak.</li>
-<li>İleri yönde Vi ve Vo değerlerini kaydet.</li>
-<li>Enerjiyi kes, diyodu ters çevir ve taramayı tekrarla.</li>
+<li>İleri yönde Vi ve Vo değerlerini kaydet (güç kaynağı ekranı kayabileceğinden Vi’yi ayrı voltmetreyle doğrulamak sağlıklıdır) <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>Enerjiyi kes, diyodu ters çevir ve taramayı tekrarla. Videoda ters DC tarama yapılmamış, yalnızca teorik olarak değinilmiştir; grafikte ise yatay eksene Vi istenmiş olsa da gerçek diyot eğrisi için VD = Vi − Vo gerekir <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ol>
 <h3 id="cihaz-ayarı">Cihaz ayarı</h3>
-<p>Jeneratör gerekmez. DC kaynağı 0–1 V arasında 0,1 V, 1–5 V arasında 1 V adımlarla artır.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 1 · Diyot karakteristikleri</span><span>s. 2</span></div><h2 id="dc-karakteristiği-ölçüm-ve-hesap">DC karakteristiği: ölçüm ve hesap</h2>
+<p>Jeneratör gerekmez. DC kaynağı 0–1 V arasında 0,1 V, 1–5 V arasında 1 V adımlarla artır. Kapatırken önce gerilimi sıfırla, sonra artı ucu çıkar, ardından kaynağı ve en son multimetreleri kapat <em>(kaynak: 2020-21 lab videosu)</em>.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 1 · Diyot karakteristikleri</span><span>s. 2</span></div><h2 id="dc-karakteristiği-ölçüm-ve-hesap">DC karakteristiği: ölçüm ve hesap</h2>
 <h3 id="beklenen-sonuç">Beklenen sonuç</h3>
-<p>İleri yönde yaklaşık 0,7 V sonra akım hızla artar; Vi = 5 V iken Vo ≈ 4,3 V ve I ≈ 4,3 mA olur. Ters yönde Vo ≈ 0 V, akım yalnız sızıntıdır.</p>
+<p>İleri yönde yaklaşık 0,7 V sonra akım hızla artar; modelle Vi = 5 V iken Vo ≈ 4,3 V ve I ≈ 4,3 mA olur. Videodaki gerçek ölçümde Vi = 5 V iken Vo = 4,43 V, I = 4,49 mA (VD ≈ 0,57–0,58 V) okunmuştur <em>(kaynak: 2020-21 lab videosu)</em>. Ters yönde Vo ≈ 0 V, akım yalnız sızıntıdır.</p>
 <h3 id="kritik-hatalar">Kritik hatalar</h3>
 <ul>
 <li>Ampermetreyi kaynağın uçlarına paralel bağlama.</li>
 <li>Diyodu ters çevirmeden önce enerjiyi mutlaka kes.</li>
 <li>Bantlı ucun katot olduğunu kontrol et.</li>
+<li>DC devreyi kapatırken gerilimi sıfırlamadan ani kesme yapma (ark oluşup elemana zarar verebilir) <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ul>
 <h3 id="hesap-ve-tablo">Hesap ve tablo</h3>
 <ul>
@@ -59,26 +60,27 @@
 </tbody>
 </table></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 1 · Diyot karakteristikleri</span><span>s. 3</span></div><h2 id="x-y-taraması">X-Y taraması</h2>
 <figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d1/cizim_xy.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d1/cizim_xy.png" alt="CH1 giriş gerilimini, CH2 1 kΩ gerilimi üzerinden akımı gösterir" loading="lazy"></a><figcaption>CH1 giriş gerilimini, CH2 1 kΩ gerilimi üzerinden akımı gösterir</figcaption></figure>
-<p><strong>Malzeme:</strong> 1N4001, zener, LED (kısa bacak katot), 1 kΩ, jeneratör, osiloskop.</p>
+<p><strong>Malzeme:</strong> 1N4001 (gri bant katot), zener (siyah bant katot), LED (kısa bacak katot), 1 kΩ, jeneratör (GW GFG-8015G), osiloskop <em>(kaynak: 2020-21 lab videosu; lab cihaz fotoğrafı)</em>.</p>
 <h3 id="bağlantı-1">Bağlantı</h3>
 <ol>
 <li>Enerjiyi kes; DC kaynağı ve ampermetreyi çıkar.</li>
 <li>Diyot katodunu doğrudan 1 kΩ dirence bağla.</li>
-<li>Jeneratör kırmızısını anoda, siyahını 0 V’a tak.</li>
+<li>Jeneratör OUTPUT 50Ω kırmızısını anoda, siyahını 0 V’a tak.</li>
 <li>CH1 ucunu anoda, CH2 ucunu direnç üstüne bağla.</li>
 <li>İki prob klipsini ortak 0 V hattına tak.</li>
 <li>Normal ve X-Y ekranlarını karşılaştır.</li>
-<li>Enerjiyi keserek zener ve LED ile tekrarla.</li>
+<li>Enerjiyi keserek zener (1N4001 ile aynı yönde) ve LED ile tekrarla <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ol>
 <h3 id="cihaz-ayarı-1">Cihaz ayarı</h3>
-<p>5 V tepe sinüs, 1 kHz–1 MHz, sıfır ofset. Başlangıçta DC, CAL, DUAL, 2 V/bölme, 0,2 ms/bölme (1 kHz); sonra X-Y kipine geç.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 1 · Diyot karakteristikleri</span><span>s. 4</span></div><h2 id="x-y-taraması-ölçüm-ve-hesap">X-Y taraması: ölçüm ve hesap</h2>
+<p>GFG-8015G’de OUTPUT 50Ω çıkışı, 5 V tepe sinüs, 1 kHz–1 MHz (frekans = kadran × RANGE Hz), OFFSET sıfır, ATT −20 dB kapalı <em>(kaynak: lab cihaz fotoğrafı)</em>. Problar X1 konumunda, VARIABLE/SWP. VAR. CAL’da, DC kuplaj. Önce CH1 5 V/bölme ile 5 V tepeyi ayarla, sonra DUAL’da CH1 ve CH2’yi 2 V/bölme, 0,2 ms/bölme (1 kHz) yap; ölçek değişince GND ile sıfır çizgisini yeniden ayarla <em>(kaynak: 2020-21 lab videosu)</em>. X-Y kipi için Protek 6502A’da XY düğmesine bas; Matrix MOS-620CH’de TIME/DIV düğmesini en sol (son) konuma çevir <em>(kaynak: lab cihaz fotoğrafı)</em>.</p></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 1 · Diyot karakteristikleri</span><span>s. 4</span></div><h2 id="x-y-taraması-ölçüm-ve-hesap">X-Y taraması: ölçüm ve hesap</h2>
 <h3 id="beklenen-sonuç-1">Beklenen sonuç</h3>
-<p>X-Y düşeyinde 1 V, 1 mA’ya karşılık gelir; iletim dizini ve ters kesim tek eğride görünür.</p>
+<p>X-Y düşeyinde 1 V, 1 mA’ya karşılık gelir; iletim dizini ve ters kesim tek eğride görünür. 5 V tepe 1 kHz’de CH2 çıkışı videoda ~4,2 V okunmuştur. 10 kHz’den itibaren 1N4001 ve zener ters bölgede geçirmeye başlar, 100 kHz’de belirginleşir, 1 MHz’de diyot özelliği bozulur; LED 1 MHz’de pozitifte bozulur <em>(kaynak: 2020-21 lab videosu)</em>.</p>
 <h3 id="kritik-hatalar-1">Kritik hatalar</h3>
 <ul>
 <li>Klipsler ortak 0 V’ta kalmalı; başka düğümü kısa devre edebilir.</li>
 <li>X-Y yatayı Vi’dir; gerçek VD için Vo değerini çıkar.</li>
-<li>Zener eşiği ve LED rengi belirsiz; 5 V her zeneri kırılmaya sokmayabilir.</li>
+<li>Ölçek (VOLTS/DIV) değişince sıfır çizgisi kayabilir; GND ile yeniden sıfırla <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>Lab zeneri siyah bantlıdır ve 5 V tepede 3. bölgede kırılma verir; farklı bir zener kullanılırsa kırılma gerilimi 5 V’tan büyük olabilir <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ul>
 <h3 id="hesap-ve-tablo-1">Hesap ve tablo</h3>
 <ul>

@@ -11,7 +11,7 @@
 </ol></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 2 · Doğrultucular</span><span>s. 2</span></div><h2 id="yarım-dalga-ve-filtre-ölçüm-ve-hesap">Yarım dalga ve filtre: ölçüm ve hesap</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d2/cizim_filter.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d2/cizim_filter.png" alt="Kondansatörlü filtre" loading="lazy" style="width:444px"></a><figcaption>Kondansatörlü filtre</figcaption></figure>
 <h3 id="cihazlar-ve-ölçüm">Cihazlar ve ölçüm</h3>
-<p>3 ve 5 V tepe sinüs, 1 kHz–1 MHz. Öneri 2 V/bölme, 0,2 ms/bölme (1 kHz), DC/CAL; filtrede küçük dalgalanmayı AC ile büyüt.</p>
+<p>GFG-8015G’de OUTPUT 50Ω çıkışı, 3 ve 5 V tepe sinüs, 1 kHz–1 MHz (frekans = kadran × RANGE Hz), OFFSET sıfır, ATT −20 dB kapalı <em>(kaynak: lab cihaz fotoğrafı)</em>. Problar X1’de, VARIABLE/SWP. VAR. CAL’da; ölçek değişince GND ile sıfırla. Videoda DUAL yarım dalgada CH1 AC, CH2 DC kuplaj; 3 V tepede 1 V/bölme, 5 V tepede 2 V/bölme veya 5 V/bölme; 10 kHz ters toparlanma için 20 µs/bölme kullanılmıştır <em>(kaynak: 2020-21 lab videosu)</em>. Filtrede küçük dalgalanmayı AC ile büyüt.</p>
 <table>
 <thead>
 <tr>
@@ -21,30 +21,39 @@
 </thead>
 <tbody>
 <tr>
-<td>Yarım dalga tepe</td>
-<td>2,3 / 4,3 V</td>
+<td>Yarım dalga tepe (model / video 5 V)</td>
+<td>2,3 / 4,3 V (videoda 5 V girişte ~4 V)</td>
+</tr>
+<tr>
+<td>10 kHz ters toparlanma (3 V / 5 V tepe)</td>
+<td>6 µs (1,1 V) / 5 µs (1 V) <em>(kaynak: 2020-21 lab videosu)</em></td>
 </tr>
 <tr>
 <td>22 / 470 µF dalgalanma (5 V, 1 kHz)</td>
 <td>0,195 / 0,00915 V</td>
+</tr>
+<tr>
+<td>470 µF filtre DC (video, 3 V tepe 1 kHz)</td>
+<td>~2,5 V düz çıkış <em>(kaynak: 2020-21 lab videosu)</em></td>
 </tr>
 </tbody>
 </table>
 <p>Filtrede RC = 1000 Ω × 22 µF = 22 ms; ΔV ≈ 4,3 / (1000 × 0,022) = 0,195 V (küçük dalgalanma).</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 2 · Doğrultucular</span><span>s. 3</span></div><h2 id="köprü-hocanın-yöntemi-laboratuvarda-istenen">Köprü: hocanın yöntemi (laboratuvarda istenen)</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d2/cizim_bridge_hoca.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d2/cizim_bridge_hoca.png" alt="Tek kanal köprü bağlantısı ve ortak toprak noktaları" loading="lazy" style="width:520px"></a><figcaption>Tek kanal köprü bağlantısı ve ortak toprak noktaları</figcaption></figure>
 <blockquote>
-<p>Ortak topraklı cihazlarda klips M ile B’yi birleştirir. Bu durumda ekranda yarım dalga görürsün.</p>
+<p>Videoda farklı bir üreteçle tam dalga görüldü; şebeke topraklı GFG-8015G ile M ucu B’ye kısa devre olur ve yarım dalga görülebilir; o durumda iki kanallı fark ölçümünü kullan <em>(kaynak: 2020-21 lab videosu)</em>.</p>
 </blockquote>
 <ol>
 <li>A, B giriş; P, M çıkış düğümlerini ayır.</li>
 <li>Diyotları A→P, B→P, M→B, M→A yönünde kur (anot→katot).</li>
-<li>100 kΩ’u P–M arasına, jeneratör kırmızısını A’ya, siyahını B’ye tak.</li>
-<li>CH1 ucu P’de, CH1 klipsi M’de. Ortak toprakta D3 devre dışı kalır; pozitif yarıda D1 yükü besler, negatif yarıda D4 jeneratörü yükler (4,3 V / 1 kHz). Galvanik yalıtımlı kaynakla tam dalga görülür.</li>
+<li>100 kΩ’u P–M arasına (tek parça yoksa videodaki gibi iki ayarlı dirençle 50 kΩ + 50 kΩ seri bağla), üreteç kırmızısını A’ya, siyahını B’ye tak <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>CH1 ucu P’de, CH1 klipsi M’de; CH1 2 V/bölme ve mutlaka DC kuplaj seç. Videoda farklı bir dijital üreteç (997–998 Hz, 5 V) ile tek kanalda tam dalga görüldü; şebeke topraklı GFG-8015G ile M ucu B’ye kısa devre olursa D3 devre dışı kalır ve yarım dalga görülür <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li><strong>Köprü + kondansatör:</strong> P–M arasına paralel kondansatör (artı P’de) bağla; DC kuplajda 470 µF ile tam düz DC, 1 µF ile bile belirgin düzleşme görülür <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ol></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 2 · Doğrultucular</span><span>s. 4</span></div><h2 id="köprü-alternatif-fark-ölçümü">Köprü: alternatif fark ölçümü</h2>
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d2/cizim_bridge.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d2/cizim_bridge.png" alt="İki kanallı fark ölçümü bağlantısı" loading="lazy" style="width:474px"></a><figcaption>İki kanallı fark ölçümü bağlantısı</figcaption></figure>
 <ol>
 <li>Her iki klipsi B’ye bağla; CH1 = P, CH2 = M.</li>
-<li>İki kanalda 2 V/bölme, 0,2 ms/bölme (1 kHz), DC ve CAL seç; CH2 INV + ADD ile P − M farkını oku.</li>
+<li>İki kanalda 2 V/bölme, 0,2 ms/bölme (1 kHz), X1 prob, DC ve CAL seç. P − M farkı için Protek 6502A’da CH2 INVERT + ALT ve CHOP birlikte (ADD); Matrix MOS-620CH’de CH2 INV + MODE ADD seç <em>(kaynak: lab cihaz fotoğrafı)</em>.</li>
 </ol>
 <h3 id="ölçüm-ve-hesap">Ölçüm ve hesap</h3>
 <table>
@@ -69,7 +78,9 @@
 <blockquote>
 <p><strong>Sık hata</strong></p>
 <ul>
-<li>Ortak topraklı jeneratörde klips M’ye takıldığında B ile birleşir, ekranda yarım dalga görülür.</li>
+<li>Şebeke topraklı GFG-8015G ile klips M’ye takıldığında B ile birleşir, ekranda yarım dalga görülür; o durumda fark ölçümünü kullan.</li>
+<li>Köprüde AC kuplajda kalma; DC bileşeni ve filtre düzleşmesini görmek için DC kuplaj şarttır <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>Breadboard ve kablo temassızlığı görüntüyü bozabilir; gevşek bacakları kontrol et <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 <li>Elektrolitik kutbunu ters takma; 1 µF için küçük dalgalanma yaklaşımı zayıftır.</li>
 <li>Tam dalga köprü çıkışında iki diyot düşümünü hesaba kat.</li>
 </ul>

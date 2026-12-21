@@ -7,29 +7,96 @@
 </ul>
 <p>Föyde yok, ek bilgi: Eklem tükenme kapasiteleri ve taşıyıcı depolanması nedeniyle yüksek frekansta kazanç düşer, faz değişir. Kare dalganın kenarları yuvarlanabilir; doyumda depolanmış yük çıkışın geçişini geciktirir.</p></article><article class="sayfa metin"><div class="ust"><span>Deney 7 · Kazancı, frekansı ve kare dalgayı incele</span><span>s. 2</span></div><h2 id="2-kazanç-frekans-ve-kare-dalga-ölçümü"><span class="bno">2.</span>Kazanç, frekans ve kare dalga ölçümü</h2>
 <figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d7/cizim_dalga.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d7/cizim_dalga.png" alt="Giriş ve çıkış dalgaları, kazanç ve faz ölçümü" loading="lazy"></a><figcaption>Giriş ve çıkış dalgaları, kazanç ve faz ölçümü</figcaption></figure>
-<p>Önce DC kuplajla çalışma noktasını kontrol et. Ardından küçük AC değişimi görmek için gerekirse AC kuplaja geç. İki kanalda prob katsayısını kontrol et.</p>
-<p>Föyde yok, önerilen başlangıç: 1 kHz sinüs, 0,2 V tepe-tepe, yaklaşık 0,96 V ofset, TIME/DIV 0,2 ms/bölme. DC kontrolde CH1 0,5 V/bölme ve CH2 2 V/bölme ile ofseti ve çıkış ortalamasını ölç. AC kuplajda CH1’i 50 mV/bölme, CH2’yi 1 V/bölme yap.</p>
+<p>Önce DC kuplajla çalışma noktasını kontrol et. Ardından küçük AC değişimi görmek için gerekirse AC kuplaja geç. İki kanalda prob anahtarının X1’de olduğunu doğrula; ölçek değiştirince sıfır çizgisini GND ile yeniden ayarla <em>(kaynak: 2020-21 lab videosu)</em>.</p>
+<p>Föyde yok, önerilen başlangıç (ana örnek): 1 kHz sinüs, 0,2 V tepe-tepe, yaklaşık 0,96 V ofset, TIME/DIV 0,2 ms/bölme. DC kontrolde CH1 0,5 V/bölme ve CH2 2 V/bölme ile ofseti ve çıkış ortalamasını ölç. AC kuplajda CH1’i 50 mV/bölme, CH2’yi 1 V/bölme yap. Videodaki ikinci örnekte 1 kHz, 0,1 V tepe (0,2 Vpp) girişle DUAL modda CH1 0,1 V/bölme, CH2 0,5 V/bölme (0,2–0,25 V girişte CH2 1 V/bölme) kullanılmış ve <code>OFFSET</code> ile kırpılmasız en büyük genlik ayarlanmıştır <em>(kaynak: 2020-21 lab videosu)</em>.</p>
 <p>Örnek ekran: CH1 4 bölme × 0,05 V = 0,2 V tepe-tepe; CH2 4 bölme × 1 V = 4 V tepe-tepe. Kazanç K = 4 V / 0,2 V = 20. Periyot 5 × 0,2 ms = 1 ms, gecikme 0,5 ms; faz = 360° × 0,5 ms / 1 ms = 180°.</p>
-<p>Ölçümünü teorik K = 20 ile karşılaştır: % fark = |K ölçülen − 20| / 20 × 100. Föy sinüs sonrası genliği ve frekansı artırmanı, ardından 1 kHz kare dalga uygulamanı ister; ofseti koru ve frekans değişince giriş genliğini tekrar ölç.</p></article></div><div class="yayma cer kalin tek"><article class="sayfa metin"><div class="ust"><span>Deney 7 · Kazancı, frekansı ve kare dalgayı incele</span><span>s. 3</span></div><h2 id="3-sınavda-sorulabilecekler"><span class="bno">3.</span>Sınavda sorulabilecekler</h2>
+<p>Ölçümünü teorik K = 20 ile karşılaştır: % fark = |K ölçülen − 20| / 20 × 100. Föy sinüs sonrası genliği ve frekansı artırmanı, ardından 1 kHz kare dalga uygulamanı ister; ofseti koru ve frekans değişince giriş genliğini tekrar ölç.</p></article></div><div class="yayma cer kalin"><article class="sayfa metin"><div class="ust"><span>Deney 7 · Kazancı, frekansı ve kare dalgayı incele</span><span>s. 3</span></div><h2 id="3-i̇kinci-örnek-ölçümleri-genlik-ve-frekans-serisi"><span class="bno">3.</span>İkinci örnek ölçümleri: genlik ve frekans serisi</h2>
+<figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d7/cizim_dalga.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d7/cizim_dalga.png" alt="Genlik ve frekans değişimine göre ölçülen çıkış kazançları" loading="lazy"></a><figcaption>Genlik ve frekans değişimine göre ölçülen çıkış kazançları</figcaption></figure>
+<p>Videodaki ikinci örnekte (β = 318–319, RB = 10 kΩ, RC = 680 Ω, VCC = 5 V) ölçülen genlik ve frekans serileri aşağıdadır <em>(kaynak: 2020-21 lab videosu)</em>:</p>
+<table>
+<thead>
+<tr>
+<th>Giriş (1 kHz)</th>
+<th>Çıkış (Vpp)</th>
+<th>Ölçülen K</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0,1 V tepe (sinüs)</td>
+<td>3,2 V</td>
+<td>16</td>
+<td>Kırpılmasız</td>
+</tr>
+<tr>
+<td>0,2 V tepe (sinüs)</td>
+<td>4,8 V</td>
+<td>12</td>
+<td>Kazanç düşer</td>
+</tr>
+<tr>
+<td>0,25 V tepe (sinüs)</td>
+<td>5,0 V</td>
+<td>10</td>
+<td>İki taraftan kırpılma başlar (VCC = 5 V)</td>
+</tr>
+<tr>
+<td>0,1 V tepe (kare dalga)</td>
+<td>4,0 V</td>
+<td>20</td>
+<td>Teorik K = 20’ye ulaşır</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Frekans (0,1 V tepe sinüs)</th>
+<th>Çıkış (Vpp)</th>
+<th>Ölçülen K</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100 Hz</td>
+<td>3,4 V</td>
+<td>17</td>
+</tr>
+<tr>
+<td>1 kHz</td>
+<td>3,2 V</td>
+<td>16</td>
+</tr>
+<tr>
+<td>10 kHz</td>
+<td>3,2 V</td>
+<td>16</td>
+</tr>
+<tr>
+<td>100 kHz</td>
+<td>2,5 V</td>
+<td>13</td>
+</tr>
+<tr>
+<td>1 MHz</td>
+<td>0,5 V</td>
+<td>2,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hocanın sorusu:</strong> K = β × RC / RB formülünde frekans yoktur; kazanç yüksek frekansta neden düşer? <em>(kaynak: 2020-21 lab videosu)</em> Kısa cevap (föyde yok, ek bilgi): transistörün iç eklem kapasiteleri ve sınırlı anahtarlama hızı yüksek frekansta sinyali zayıflatır.</p></article><article class="sayfa metin"><div class="ust"><span>Deney 7 · Kazancı, frekansı ve kare dalgayı incele</span><span>s. 4</span></div><h2 id="4-sınavda-sorulabilecekler"><span class="bno">4.</span>Sınavda sorulabilecekler</h2>
 <figure class="cizim"><a href="/elektronik-laboratuvari/cizim/d7/cizim_03_ozet.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d7/cizim_03_ozet.png" alt="Hesaplanan kavram özeti" loading="lazy"></a><figcaption>Hesaplanan kavram özeti</figcaption></figure>
 <ul>
-<li>
-<p><strong>Üst kırpılma hangi bölge?</strong><br>
-Cevap: Kesim.</p>
-</li>
-<li>
-<p><strong>Alt kırpılma hangi bölge?</strong><br>
-Cevap: Doyum, VCE yaklaşık 0,2 V.</p>
-</li>
-<li>
-<p><strong>Frekans artınca kazanç neden düşebilir?</strong><br>
-Cevap: Eklem kapasiteleri ve taşıyıcı depolanması.</p>
-</li>
-<li>
-<p><strong>4 Vpp çıkış ve 0,2 Vpp girişte gerilim kazancı kaçtır?</strong><br>
-Cevap: 20.</p>
-</li>
-</ul></article></div><section class="test cer kalin" data-test="d7/03-olcum-kirpilma"><div class="test-bas"><h2>Kendini dene</h2><span class="test-puan" aria-live="polite">4 soru · cevaplamadın</span></div><ol><li class="soru" data-dogru="0"><p class="soru-metin">Üst kırpılma hangi bölge?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>Kesim.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>Doyum, VCE yaklaşık 0,2 V.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>Eklem kapasiteleri ve taşıyıcı depolanması.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>Her durumda sıfırdır.</span></button></div><p class="aciklama" hidden>Kesim.</p></li><li class="soru" data-dogru="1"><p class="soru-metin">Alt kırpılma hangi bölge?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>Kesim.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>Doyum, VCE yaklaşık 0,2 V.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>Eklem kapasiteleri ve taşıyıcı depolanması.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>Her durumda sıfırdır.</span></button></div><p class="aciklama" hidden>Doyum, VCE yaklaşık 0,2 V.</p></li><li class="soru" data-dogru="2"><p class="soru-metin">Frekans artınca kazanç neden düşebilir?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>Kesim.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>Doyum, VCE yaklaşık 0,2 V.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>Eklem kapasiteleri ve taşıyıcı depolanması.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>Her durumda sıfırdır.</span></button></div><p class="aciklama" hidden>Eklem kapasiteleri ve taşıyıcı depolanması.</p></li><li class="soru" data-dogru="3"><p class="soru-metin">4 Vpp çıkış ve 0,2 Vpp girişte gerilim kazancı kaçtır?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>5.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>0,05.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>2.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>20.</span></button></div><p class="aciklama" hidden>20.</p></li></ol><button type="button" class="dug acik k test-sifirla">Baştan çöz</button></section><p class="sim-not" style="max-width:none;margin:24px 0 0"><b>Bu deneyi simüle et:</b> devre, deneydeki parçalarla canlı çalışır. <a href="/elektronik-laboratuvari/deney/d7/#simulasyon">Simülasyona git →</a></p><div class="ders-alt"><a class="dug acik k" href="/elektronik-laboratuvari/ders/d7/02-devre-kurulumu/">← Bölüm 2</a><span class="not">Elektronik Laboratuvarı çalışma notları.</span><a class="dug k" href="/elektronik-laboratuvari/ders/d7/04-hatalar-fizik/">Bölüm 4: Kırpılma ve frekans →</a></div></main><script>
+<li><strong>Üst kırpılma hangi bölge?</strong><br>
+Cevap: Kesim.</li>
+<li><strong>Alt kırpılma hangi bölge?</strong><br>
+Cevap: Doyum, VCE yaklaşık 0,2 V.</li>
+<li><strong>K = β × RC / RB formülünde frekans olmadığı hâlde yüksek frekansta kazanç neden düşer?</strong><br>
+Cevap: Transistörün iç kapasiteleri, taşıyıcı depolanması ve sınırlı hızı nedeniyle.</li>
+<li><strong>4 Vpp çıkış ve 0,2 Vpp girişte gerilim kazancı kaçtır?</strong><br>
+Cevap: 20.</li>
+</ul></article></div><section class="test cer kalin" data-test="d7/03-olcum-kirpilma"><div class="test-bas"><h2>Kendini dene</h2><span class="test-puan" aria-live="polite">4 soru · cevaplamadın</span></div><ol><li class="soru" data-dogru="0"><p class="soru-metin">Üst kırpılma hangi bölge?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>Kesim.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>Doyum, VCE yaklaşık 0,2 V.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>Eklem kapasiteleri ve taşıyıcı depolanması.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>Her durumda sıfırdır.</span></button></div><p class="aciklama" hidden>Kesim.</p></li><li class="soru" data-dogru="1"><p class="soru-metin">Alt kırpılma hangi bölge?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>Kesim.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>Doyum, VCE yaklaşık 0,2 V.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>Eklem kapasiteleri ve taşıyıcı depolanması.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>Her durumda sıfırdır.</span></button></div><p class="aciklama" hidden>Doyum, VCE yaklaşık 0,2 V.</p></li><li class="soru" data-dogru="2"><p class="soru-metin">K = β × RC / RB formülünde frekans olmadığı hâlde yüksek frekansta kazanç neden düşer?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>Kesim.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>Doyum, VCE yaklaşık 0,2 V.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>Transistörün iç kapasiteleri, taşıyıcı depolanması ve sınırlı hızı nedeniyle.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>Her durumda sıfırdır.</span></button></div><p class="aciklama" hidden>Transistörün iç kapasiteleri, taşıyıcı depolanması ve sınırlı hızı yüksek frekansta kazancı düşürür.</p></li><li class="soru" data-dogru="3"><p class="soru-metin">4 Vpp çıkış ve 0,2 Vpp girişte gerilim kazancı kaçtır?</p><div class="secenekler"><button type="button" class="secenek" data-i="0"><span class="harf">A</span><span>5.</span></button><button type="button" class="secenek" data-i="1"><span class="harf">B</span><span>0,05.</span></button><button type="button" class="secenek" data-i="2"><span class="harf">C</span><span>2.</span></button><button type="button" class="secenek" data-i="3"><span class="harf">D</span><span>20.</span></button></div><p class="aciklama" hidden>20.</p></li></ol><button type="button" class="dug acik k test-sifirla">Baştan çöz</button></section><p class="sim-not" style="max-width:none;margin:24px 0 0"><b>Bu deneyi simüle et:</b> devre, deneydeki parçalarla canlı çalışır. <a href="/elektronik-laboratuvari/deney/d7/#simulasyon">Simülasyona git →</a></p><div class="ders-alt"><a class="dug acik k" href="/elektronik-laboratuvari/ders/d7/02-devre-kurulumu/">← Bölüm 2</a><span class="not">Elektronik Laboratuvarı çalışma notları.</span><a class="dug k" href="/elektronik-laboratuvari/ders/d7/04-hatalar-fizik/">Bölüm 4: Kırpılma ve frekans →</a></div></main><script>
 document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
   var e = k.querySelector('[aria-current]');
   if (e && k.scrollWidth > k.clientWidth) k.scrollLeft = Math.max(0, e.offsetLeft - (k.clientWidth - e.offsetWidth) / 2);

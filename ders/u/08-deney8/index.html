@@ -2,8 +2,7 @@
 <figure class="cizim sema"><a href="/elektronik-laboratuvari/cizim/d8/cizim_devre.png" target="_blank" rel="noopener"><img src="/elektronik-laboratuvari/cizim/d8/cizim_devre.png" alt="IRF510 ortak source" loading="lazy" style="width:487px"></a><figcaption>IRF510 ortak source</figcaption></figure>
 <ul>
 <li><strong>Kutuplamasız:</strong> VGS = 0 V → kesim → D ≈ 15 V.</li>
-<li><strong>Yükseltme için:</strong> Gate DC gerilimi eşiğin üzerinde olmalı.</li>
-<li><strong>Belirsiz:</strong> Gate kutuplamasının laboratuvarda nasıl sağlandığı doğrulanmadı.</li>
+<li><strong>Yükseltme için:</strong> Gate DC gerilimi eşiğin üzerinde olmalı; laboratuvarda <strong>jeneratörün OFFSET düğmesiyle</strong> sağlanır <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ul>
 <h3 id="malzeme-ve-uçlar">Malzeme ve uçlar</h3>
 <p>IRF510, RG 10 kΩ, RD 1 kΩ, 15 V kaynak. Yazılı yüz önde, bacaklar aşağıda: G–D–S; metal sırt D’ye bağlıdır.</p>
@@ -13,53 +12,67 @@
 <li>S’yi 0 V’a bağla.</li>
 <li>D ile +15 V arasına RD = 1 kΩ koy.</li>
 <li>G ile giriş arasına RG = 10 kΩ tak.</li>
-<li>DC kaynağı 15 V’a ayarla; artı +15 V, eksi 0 V.</li>
-<li>Jeneratör kırmızısı girişte, siyahı 0 V’ta.</li>
-<li>CH1 girişte, CH2 D’de; iki klips ortak 0 V’ta.</li>
-<li>Önce kutuplamasız çıkışı izle (D ≈ 15 V); yükseltme için gate’i eşik (2–4 V) üstüne kutuplayıp D’yi yaklaşık 7,5 V’a getir.</li>
+<li>DC kaynağı 15 V’a ayarla (ekran kayabileceğinden ayrı voltmetreyle doğrula); artı +15 V, eksi 0 V <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>Jeneratör OUTPUT 50Ω kırmızısı girişte, siyahı 0 V’ta.</li>
+<li>CH1 girişte (10 kΩ giriş ucu), CH2 D’de (çıkış D–S arasından); iki klips ortak 0 V’ta (S’de) <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li>Önce kutuplamasız çıkışı izle (D ≈ 15 V); yükseltme için jeneratörün OFFSET düğmesiyle gate’i eşik (2–4 V) üstüne kutupla.</li>
 </ol>
-<h3 id="olası-gate-kutuplaması-olası-uygulama-hocanın-yöntemi-doğrulanmadı">Olası gate kutuplaması (olası uygulama, hocanın yöntemi doğrulanmadı)</h3>
-<ol>
-<li>Jeneratörün OFFSET düğmesiyle girişi yukarı kaydır (Deney 7’deki gibi).</li>
-<li>Güç kaynağının ikinci kanalından gate’e RG üzerinden DC ver (yalnız galvanik yalıtımlı ise seri toplama yapılabilir).</li>
-</ol></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 8 · MOSFET yükselteci</span><span>s. 2</span></div><h2 id="mosfet-yükselteci-ölçüm-ve-hesap">MOSFET yükselteci: ölçüm ve hesap</h2>
+<h3 id="gate-kutuplaması">Gate kutuplaması</h3>
+<ul>
+<li><strong>Ana yöntem:</strong> GW GFG-8015G jeneratörün OFFSET düğmesiyle girişin DC seviyesini yukarı kaydır <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li><strong>Kısa alternatif:</strong> Güç kaynağının ikinci kanalından gate’e RG üzerinden DC ver (yalnız galvanik yalıtımlı ise seri toplama yapılabilir).</li>
+</ul></article><article class="sayfa metin"><div class="ust"><span>Uygulama kartları · Deney 8 · MOSFET yükselteci</span><span>s. 2</span></div><h2 id="mosfet-yükselteci-ölçüm-ve-hesap">MOSFET yükselteci: ölçüm ve hesap</h2>
 <h3 id="cihazlar">Cihazlar</h3>
-<p>Yaklaşık 0,1 V sinüs, 1 V’a kadar artır. Öneri 100 Hz; DC’de CH1 1–2 V/bölme, CH2 5 V/bölme. AC ölçümde CH1 50 mV/bölme, CH2 dalgaya göre, 2 ms/bölme.</p>
+<ul>
+<li><strong>GW GFG-8015G</strong> <em>(kaynak: lab cihaz fotoğrafı)</em>: sinüs (<code>FUNCTION</code>), <code>OUTPUT 50Ω</code>, <strong>1 kHz</strong> (kadran 1,0 × RANGE 1K), <strong>0,1 V tepe</strong> sinüs (sonra 1 V’a kadar artır) <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li><strong>Osiloskop:</strong> prob X1 (X10’da okunan ×10), VARIABLE/SWP. VAR. = CAL, önce GND ile sıfır çizgisi (ölçek değiştirince yeniden ayarla) <em>(kaynak: 2020-21 lab videosu)</em>. İki kanal birlikte: Protek 6502A’da ALT/CHOP, Matrix MOS-620CH’de MODE DUAL; tersleme kapalı (Protek 6502A’da CH2 INVERT, Matrix MOS-620CH’de CH2 INV) <em>(kaynak: lab cihaz fotoğrafı)</em>.</li>
+<li><strong>Ölçekler:</strong> Lab ana ayarı AC’de CH1 0,1 V/bölme, CH2 1 V/bölme <em>(kaynak: 2020-21 lab videosu)</em>; DC kontrolde CH1 1–2 V/bölme, CH2 5 V/bölme.</li>
+</ul>
 <h3 id="ölçüm-tablosu">Ölçüm tablosu</h3>
 <table>
 <thead>
 <tr>
 <th>Ölçüm</th>
-<th>Beklenen/temsili</th>
+<th>Gerçek lab <em>(2020-21 videosu)</em></th>
+<th>Temsili örnek</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Kutuplamasız D</td>
 <td>≈15 V</td>
+<td>≈15 V</td>
 </tr>
 <tr>
-<td>Kutuplu DC D / ID</td>
-<td>7,5 V / 7,5 mA</td>
+<td>Vin,pp (1 kHz, 0,1 V tepe)</td>
+<td>0,20 V</td>
+<td>0,20 V</td>
 </tr>
 <tr>
-<td>Vin,pp / Vout,pp</td>
-<td>0,20 / 2 V</td>
+<td>IRF510 Vout,pp / Kv</td>
+<td>0,36 V / ≈1,8 (100 kHz: ≈1,7; ≥1 MHz: yok)</td>
+<td>2 V / 10</td>
 </tr>
 <tr>
-<td>Kazanç / faz</td>
-<td>10 / 180°</td>
+<td>IRF530 Vout,pp / Kv</td>
+<td>8,8 V / ≈44 (1 V’a doğru kırpılır)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Faz farkı</td>
+<td>180°</td>
+<td>180°</td>
 </tr>
 </tbody>
 </table>
 <h3 id="hesap">Hesap</h3>
-<p>ID = (15 − 7,5) V / 1000 Ω = 7,5 mA. Örnek Kv = 2 / 0,20 = 10; T = 5 × 2 ms = 10 ms, faz = 360° × 5 ms / 10 ms = 180°.</p>
+<p>Temsili örnek: ID = (15 − 7,5) V / 1000 Ω = 7,5 mA; Kv = 2 / 0,20 = 10; T = 5 × 2 ms = 10 ms, faz = 360° × 5 ms / 10 ms = 180°. Gerçek lab ölçümünde IRF510 ile Kv = 0,36 V / 0,20 V = 1,8 (IRF530 ile 8,8 V / 0,20 V = 44) elde edildi <em>(kaynak: 2020-21 lab videosu)</em>.</p>
 <blockquote>
 <p><strong>Sık hata</strong></p>
 <ul>
-<li>IRF510 sıfır gate geriliminde kesimdedir (eşik 2–4 V).</li>
+<li>IRF510 sıfır gate geriliminde kesimdedir (eşik 2–4 V); OFFSET ile kutuplama yap.</li>
 <li>D’ye veya +15 V’a klips bağlama; metal sırtı komşu iletkene değdirme.</li>
-<li>Vpp ile tepeyi karıştırma; kazanç örneği temsilidir.</li>
+<li>Vpp ile tepeyi karıştırma; ölçek değiştirince sıfır çizgisini GND ile yenile.</li>
 </ul>
 </blockquote></article></div><div class="ders-alt"><a class="dug acik k" href="/elektronik-laboratuvari/ders/u/07-deney7/">← Bölüm 7</a><span class="not">Elektronik Laboratuvarı çalışma notları.</span><a class="dug k" href="/elektronik-laboratuvari/ders/u/09-deney9/">Bölüm 9: Deney 9 · Transistör anahtar →</a></div></main><script>
 document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
