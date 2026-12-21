@@ -13,7 +13,8 @@
 <li>Köprü için A, B giriş; P, M çıkış düğümlerini ayır.</li>
 <li>Diyotları A→P, B→P, M→A, M→B yönünde kur (ok yönü anot→katot).</li>
 <li>100 kΩ’u P–M arasına, jeneratör kırmızısını A’ya, siyahını B’ye tak.</li>
-<li>CH1=P, CH2=M, her iki klips=B; INV CH2 + ADD ile farkı oku.</li>
+<li>Hocanın yöntemi: CH1 prob ucu P, klips M. Ortak şebeke toprağı M ile B’yi kısa devre eder. D3 devre dışı kalır, pozitif yarıda D1 yükü besler, negatif yarıda D4 jeneratörü yükler. Ekranda yarım dalga görülür. Galvanik yalıtımlı (topraksız) jeneratör veya transformatörle tam dalga görülür.</li>
+<li>Alternatif: CH1=P, CH2=M, her iki klips=B. Eşit VOLTS/DIV, DC ve CAL ile CH2 INV (tersleme) + ADD (toplama) kullanarak P − M farkını oku.</li>
 </ol>
 <h3 id="cihazlar">Cihazlar</h3>
 <p>Yarım dalga: 3 ve 5 V tepe sinüs, 1 kHz–1 MHz. Köprü: 5 V tepe. Öneri 2 V/bölme, 0,2 ms/bölme (1 kHz), DC/CAL; filtrede küçük dalgalanmayı AC ile büyüt.</p>
@@ -35,20 +36,24 @@
 <td>0,195 / 0,00915 V</td>
 </tr>
 <tr>
-<td>Köprü tepe / fç (1 kHz)</td>
+<td>Köprü, ortak topraklı tek kanal tepe / fç (1 kHz)</td>
+<td>4,3 V / 1 kHz</td>
+</tr>
+<tr>
+<td>Köprü, fark ölçümü tepe / fç (1 kHz)</td>
 <td>3,6 V / 2 kHz</td>
 </tr>
 </tbody>
 </table>
 <h3 id="hesap">Hesap</h3>
-<p>Köprüde iki ileri düşüm: 5 − 2 × 0,7 = 3,6 V. Filtrede RC = 1000 Ω × 22 µF = 22 ms; ΔV ≈ 4,3/(1000 × 0,022) = 0,195 V (küçük dalgalanma).</p>
+<p>Normal köprü çalışmasında iki ileri düşüm: 5 − 2 × 0,7 = 3,6 V. Filtrede RC = 1000 Ω × 22 µF = 22 ms; ΔV ≈ 4,3/(1000 × 0,022) = 0,195 V (küçük dalgalanma).</p>
 <blockquote>
 <p><strong>Sık hata</strong></p>
 <ul>
-<li>Köprüde M’ye toprak klipsi takma; B ile kısa devre olur.</li>
+<li>Ortak topraklı jeneratörde M’ye klips takıldığında B ile kısa devre oluşur, ekranda yarım dalga görülür.</li>
 <li>Elektrolitik kutbunu ters takma.</li>
 <li>1 µF için küçük dalgalanma yaklaşımı zayıftır.</li>
-<li>Köprüde iki diyot düşümünü hesaba kat.</li>
+<li>Tam dalga köprü çıkışında iki diyot düşümünü hesaba kat.</li>
 </ul>
 </blockquote></article></div><div class="ders-alt"><a class="dug acik k" href="/elektronik-laboratuvari/ders/u/01-deney1/">← Bölüm 1</a><span class="not">Elektronik Laboratuvarı çalışma notları.</span><a class="dug k" href="/elektronik-laboratuvari/ders/u/03-deney3/">Bölüm 3: Deney 3 · Kenetleyici ve gerilim katlayıcı →</a></div></main><script>
 document.querySelectorAll('.bas nav, .yol').forEach(function (k) {
