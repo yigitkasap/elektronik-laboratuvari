@@ -128,7 +128,8 @@
 </li>
 <li><strong>K = Vout,pp / Vin,pp</strong> · K gerilim kazancı (birimsiz), Vout,pp ve Vin,pp tepeden tepeye gerilimler (V) · (faz φ = 360° × Δt / T)
 <ul>
-<li>Örnek: 2 / 0,2 = 10; Δt = 0,5 ms, T = 1 ms → 180°.</li>
+<li>Örnek: giriş 0,5 V tepe (1 V tepe-tepe), çıkış 10 V tepe-tepe → K = 10 / 1 = 10; Δt = 0,5 ms, T = 1 ms → 180°.</li>
+<li>İkinci örnek (video): RD = 1,5 kΩ, VDD = 22,6 V; ölçülen K ≈ 5,6.</li>
 </ul>
 </li>
 </ul>
@@ -158,16 +159,21 @@
 </ul>
 </li>
 <li><strong>gm = dID / dVGS = 2 × K × (VGS − VT)</strong> · gm geçiş iletkenliği (S, A/V), K katsayı (A/V²) · (ΔID ≈ gm × ΔVGS, ΔVDS = −RD × ΔID)</li>
-<li><strong>Av = −gm × RD</strong> ve <strong>Kv = |Av| = 2 × K × (VGS − VT) × RD</strong> · Kv = 2 × √(K × ID) × RD (birimsiz) · (vDS ≈ A − Kv × vS; IRF510 için pozitif DC kutuplama gerekir)
+<li><strong>Av = −gm × RD</strong> ve <strong>Kv = |Av| = 2 × K × (VGS − VT) × RD</strong> · Kv = 2 × √(K × ID) × RD (birimsiz) · (vDS ≈ A − Kv × vS; IRF510 için pozitif DC kutuplama gerekir, labda jeneratörün OFFSET düğmesiyle)
 <ul>
-<li>Örnek: Kv = 2 / 0,20 = 10; Δt = 5 ms, T = 10 ms → φ = 180°.</li>
+<li>Örnek (temsili): Kv = 2 / 0,20 = 10; Δt = 5 ms, T = 10 ms → φ = 180°.</li>
+<li>Video ölçümü (IRF510, 1 kHz): Kv = 0,36 V / 0,2 V ≈ 1,8; faz 180°.</li>
 </ul>
 </li>
 </ul>
 <h2 id="deney-9--transistör-anahtar"><span class="fk-d9">Deney 9 · Transistör anahtar</span></h2>
 <ul>
 <li><strong>IE = IC + IB</strong> ve <strong>IC ≈ β × IB</strong> · IE emetör, IC kolektör, IB baz akımı (A), β akım kazancı (birimsiz) · (aktif bölge)</li>
-<li><strong>IB ≈ (VS − VBE) / R1</strong> ve <strong>IC,doyum ≈ (VCC − VCE,doyum) / R2</strong> · VS giriş, VCC besleme, VBE baz-emetör, VCE,doyum doyum gerilimi (V), R1 ve R2 (Ω) · (Şekil 24; doyum koşulu β × IB ≥ IC,doyum)</li>
+<li><strong>IB ≈ (VS − VBE) / R1</strong> ve <strong>IC,doyum ≈ (VCC − VCE,doyum) / R2</strong> · VS giriş, VCC besleme, VBE baz-emetör, VCE,doyum doyum gerilimi (V), R1 ve R2 (Ω) · (Şekil 24; doyum koşulu β × IB ≥ IC,doyum)
+<ul>
+<li>Örnek: VS = 3,5 V (OUTPUT PULSE), β = 100 → IB = 2,8 V / 10 kΩ = 0,28 mA; β × IB = 28 mA &gt; IC,doyum = 11,9 mA → doyum, LED söner.</li>
+</ul>
+</li>
 <li><strong>ILED ≈ (VCC − VLED) / R2</strong> · ILED LED akımı (A), VLED ileri LED gerilimi (V) · (Şekil 24, düşük giriş)
 <ul>
 <li>Örnek: 12 V, 1 kΩ ve 2 V LED → 10 mA.</li>
@@ -175,7 +181,7 @@
 </li>
 <li><strong>IB = (VS − VBE − VLED) / (R1 + (β + 1) × R2)</strong> · IE = (β + 1) × IB, VE = VLED + IE × R2, VCE = VCC − VE (V) · (Şekil 25, aktif bölge)
 <ul>
-<li>Örnek: VS = 5 V, β = 100, VBE = 0,7 V, R1 = 10 kΩ, R2 = 1 kΩ, VLED = 2 V → IB ≈ 20,72 µA, IE ≈ 2,09 mA, VE ≈ 4,09 V.</li>
+<li>Örnek: VS = 3,5 V, β = 100, VBE = 0,7 V, R1 = 10 kΩ, R2 = 1 kΩ, VLED = 2 V → IB ≈ 7,21 µA, IE ≈ 0,73 mA, VE ≈ 2,73 V.</li>
 </ul>
 </li>
 <li><strong>DUTY = tyüksek / T × %100</strong> · tyüksek yüksek seviye süresi (s), T periyot (s) · (kare dalga görev çevrimi; T = 1 / f)
@@ -200,7 +206,7 @@
 <li><strong>Kv = −2 × K × RD × VT</strong> · Kv gerilim kazancı (birimsiz) · (Deney 8, negatif eşikli tip için sıfır gate civarında geçerli)</li>
 <li><strong>VS = IB × R1 + VBE + VLED + IE × R2</strong> ve <strong>IE ≈ (VCC − VCE,doyum − VLED) / R2</strong> · (Deney 9, Şekil 25 çevre denklemi ve varsayımsal doyum akımı)
 <ul>
-<li>Örnek: VCE,doyum ≈ 0,1 V varsayımıyla 9,9 mA; fakat bu örnekte 5 V giriş doyum için yeterli değildir.</li>
+<li>Örnek: VCE,doyum ≈ 0,1 V varsayımıyla 9,9 mA; fakat bu örnekte 3,5 V giriş doyum için yeterli değildir.</li>
 </ul>
 </li>
 <li><strong>P = I² × R</strong> · P güç (W), I akım (A), R direnç (Ω) · (direnç üzerinde harcanan güç)</li>

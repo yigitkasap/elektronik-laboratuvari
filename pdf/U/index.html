@@ -596,13 +596,13 @@
 <h3 id="cihaz-ayarı">Cihaz ayarı</h3>
 <ul>
 <li><strong>Jeneratör (GW GFG-8015G)</strong> <em>(kaynak: lab cihaz fotoğrafı)</em>: <code>FUNCTION</code> sinüs, <code>RANGE</code> 1K × kadran 1,0 = 1 kHz, çıkış <code>OUTPUT 50Ω</code>, <code>OFFSET</code> 0. Başlangıç <strong>0,5 V tepe (1 V tepe-tepe), 1 kHz</strong> sinüstür; 2 V tepeye kadar artırılır <em>(kaynak: 2020-21 lab videosu)</em>. (Küçük sinyal kontrolü için 0,2 Vpp de kullanılabilir.)</li>
-<li><strong>Osiloskop:</strong> Problar X1; ölçek değiştirince sıfır çizgisini GND ile yeniden ayarla <em>(kaynak: 2020-21 lab videosu)</em>. Grup önerisi: CH1 50 mV/bölme, 0,2 ms/bölme, DC kontrolde CH2 2–5 V/bölme, AC ölçümde CH2 1 V/bölme. Video ayarı (0,5 V tepe giriş): TIME/DIV 1 ms/bölme, CH1 0,5 V/bölme, CH2 2 V/bölme → 1 V/bölme; 2 V girişte CH2 5 V/bölme DUAL <em>(kaynak: 2020-21 lab videosu)</em>.</li>
+<li><strong>Osiloskop:</strong> Problar X1; ölçek değiştirince sıfır çizgisini GND ile yeniden ayarla <em>(kaynak: 2020-21 lab videosu)</em>. Grup önerisi: CH1 0,5 V/bölme, 0,2 ms/bölme, DC kontrolde CH2 2–5 V/bölme, AC ölçümde CH2 2 V/bölme. Video ayarı (0,5 V tepe giriş): TIME/DIV 1 ms/bölme, CH1 0,5 V/bölme, CH2 2 V/bölme → 1 V/bölme; 2 V girişte CH2 5 V/bölme DUAL <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 <li><strong>X-Y faz kontrolü</strong> <em>(kaynak: lab cihaz fotoğrafı)</em>: Protek 6502A’da ayrı <strong>XY</strong> düğmesi; Matrix MOS-620CH’de <strong>TIME/DIV</strong> düğmesinin en sol (son) konumu. Sola yatık doğru 180° faz farkını doğrular <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ul>
 <h2 id="ortak-source-fet-yükselteci-ölçüm-ve-hesap">Ortak source FET yükselteci: ölçüm ve hesap</h2>
 <h3 id="beklenen-sonuç">Beklenen sonuç</h3>
 <ul>
-<li><strong>Ana örnek (grup):</strong> DC drain ≈ 9 V; 0,2 Vpp girişte çıkış ≈ 2 Vpp, ölçülen kazanç K ≈ 9 (tasarım K = 10) ve faz farkı 180°.</li>
+<li><strong>Ana örnek (grup):</strong> DC drain ≈ 9 V; 1 Vpp (0,5 V tepe) girişte çıkış ≈ 9 Vpp, ölçülen kazanç K ≈ 9 (tasarım K = 10) ve faz farkı 180°.</li>
 <li><strong>İkinci örnek (video, RD = 1,5 kΩ, VDD = 22,6 V):</strong> 0,5 V tepe (1 Vpp) girişte 2 V/bölmede K = 5 (5 Vpp), 1 V/bölmede <strong>K = 5,6</strong> (5,6 Vpp) ve faz 180° <em>(kaynak: 2020-21 lab videosu)</em>.</li>
 </ul>
 <h3 id="kritik-hatalar">Kritik hatalar</h3>
@@ -628,7 +628,7 @@
 </li>
 <li><strong>K = Vout,pp / Vin,pp</strong> · K gerilim kazancı (birimsiz), Vout,pp ve Vin,pp tepeden tepeye gerilimler (V) · (küçük sinyal)
 <ul>
-<li>Örnek: K = 2 / 0,2 = 10; faz = 360° × 0,5 / 1 = 180°.</li>
+<li>Örnek: K = 10 V / 1 V = 10 (giriş 0,5 V tepe); faz = 360° × 0,5 / 1 = 180°.</li>
 </ul>
 </li>
 </ul>
